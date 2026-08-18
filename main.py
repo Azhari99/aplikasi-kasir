@@ -25,7 +25,7 @@ def tambah_barang():
 
 tk.Label(
     window, 
-    text="Selamat Datang di Aplikasi Kasir", 
+    text="Aplikasi Kasir", 
     font=("Arial", 20, "bold")
 ).pack(pady=20)
 
