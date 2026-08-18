@@ -37,7 +37,7 @@ input_nama = tk.Entry(window)
 input_nama.pack()
 
 # Harga Barang
-label_harga = tk.Label(window, text="Harga Produk:")
+label_harga = tk.Label(window, text="Harga:")
 label_harga.pack()
 
 input_harga = tk.Entry(window)
@@ -53,7 +53,7 @@ input_jumlah.pack()
 # Tombol Tambah Barang
 tk.Button(
     window, 
-    text="Tambah ke Keranjang", 
+    text="Tambah", 
     command=tambah_barang
 ).pack(pady=20)
 
