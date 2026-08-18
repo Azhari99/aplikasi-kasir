@@ -53,7 +53,7 @@ input_jumlah.pack()
 # Tombol Tambah Barang
 tk.Button(
     window, 
-    text="Tambah", 
+    text="Tambah ke keranjang", 
     command=tambah_barang
 ).pack(pady=20)
 
